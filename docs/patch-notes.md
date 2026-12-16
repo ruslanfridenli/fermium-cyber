@@ -321,3 +321,4 @@
 - patch 79 — fermium cyber — fractal forge
 - patch 80 — fermium cyber — fractal forge
 - patch 81 — fermium cyber — fractal forge
+- patch 82 — fermium cyber — fractal forge
